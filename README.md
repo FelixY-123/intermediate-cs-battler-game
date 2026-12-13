@@ -365,11 +365,15 @@ classDiagram
         -height: int
         -offsetX: int
         -offsetY: int
+        -screen: Screen
         +getArt() String[]
         +getWidth() int
         +getHeight() int
         +setOffset(dx: int, dy: int) void
         +animateHit() void
+        +getOffsetX() int
+        +getOffsetY() int
+        +setScreen(screen: Screen) void
     }
 
     class Screen {
